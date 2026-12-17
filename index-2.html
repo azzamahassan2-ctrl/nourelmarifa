@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدرسة نور المعرفة | نحن نصنع المستقبل</title>
+<meta name="description" content="مدرسة نور المعرفة: ابتدائي ومتوسط وثانوي. نحن نصنع المستقبل.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{
+  colors:{navy:'#1E3A8A',deep:'#172B69',gold:'#F5A623',sky2:'#38BDF8',mist:'#F4F7FC'},
+  fontFamily:{sans:['Cairo','sans-serif']}
+}}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:Cairo,sans-serif}
+  section[id],footer[id]{scroll-margin-top:6.5rem}
+  @media (min-width:1024px){section[id],footer[id]{scroll-margin-top:8.5rem}}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:.6rem;font-weight:700;padding:.7rem 1.4rem;transition:.2s}
+  .btn:hover{transform:translateY(-2px)}
+  .card{background:#fff;border:1px solid #e5eaf3;border-radius:1rem;box-shadow:0 6px 20px rgba(30,58,138,.07)}
+  .ico{width:2rem;height:2rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  :focus-visible{outline:3px solid #F5A623;outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="bg-white text-slate-700 antialiased">
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 bg-white shadow-sm">
+  <div class="md:hidden bg-deep text-white text-xs py-1.5 flex justify-center gap-5" dir="ltr"><a href="tel:0123081098">☎ 0123081098</a></div>
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+    <a href="#home" class="flex items-center gap-2 sm:gap-3 min-w-0">
+      <img src="logo.png" alt="شعار مدرسة نور المعرفة" class="logo h-11 sm:h-14 w-auto shrink-0">
+      <span class="leading-tight">
+        <span class="block font-extrabold text-navy text-base sm:text-xl">مدرسة نور المعرفة</span>
+        <span class="block text-xs text-slate-500">نحن نصنع المستقبل</span>
+      </span>
+    </a>
+    <div class="flex items-center gap-2 sm:gap-4 shrink-0">
+      <a href="tel:0123081098" class="hidden md:block text-sm font-semibold text-navy" dir="ltr">0123081098</a>
+      <a href="#register" class="btn bg-gold text-deep !px-3 sm:!px-5 !py-2 text-sm">سجّل الآن</a>
+      <button id="menuBtn" class="lg:hidden p-2 text-navy" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="nav" class="hidden lg:block border-t border-slate-100">
+    <ul class="max-w-6xl mx-auto px-4 flex flex-col lg:flex-row lg:justify-center lg:gap-10 font-semibold text-sm">
+      <li><a class="nav-link block py-3 border-b-2 border-transparent" href="#home">الرئيسية</a></li>
+      <li><a class="nav-link block py-3 border-b-2 border-transparent" href="#stages">المراحل الدراسية</a></li>
+      <li><a class="nav-link block py-3 border-b-2 border-transparent" href="#why">لماذا مدرستنا</a></li>
+      <li><a class="nav-link block py-3 border-b-2 border-transparent" href="#news">الأخبار والأنشطة</a></li>
+      <li><a class="nav-link block py-3 border-b-2 border-transparent" href="#register">القبول والتسجيل</a></li>
+      <li><a class="nav-link block py-3 border-b-2 border-transparent" href="#contact">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- البانر -->
+<section id="home" class="relative overflow-hidden bg-mist">
+  <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-navy"></div>
+  <div class="absolute -bottom-20 right-1/3 w-52 h-52 rounded-3xl rotate-12 bg-sky-100"></div>
+  <div class="relative max-w-6xl mx-auto px-4 py-12 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="inline-block rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-sm font-semibold px-4 py-1">✓ القبول والتسجيل مفتوح للعام الدراسي الجديد</p>
+      <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-navy !leading-snug">نحن نصنع<br><span class="text-gold">المستقبل</span></h1>
+      <p class="mt-4 text-lg leading-loose max-w-md">بيئة تعليمية ملهمة من المرحلة الابتدائية حتى الثانوية، لبناء جيل متفوق ومبدع.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#register" class="btn bg-gold text-deep">التسجيل والقبول ←</a>
+        <a class="wa btn border-2 border-navy text-navy bg-white" data-msg="السلام عليكم، لدي استفسار عن مدرسة نور المعرفة" target="_blank" rel="noopener">راسلنا على واتساب</a>
+      </div>
+      <ul class="mt-8 pt-5 border-t border-slate-200 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+        <li><span class="text-gold">★</span> مناهج متميزة</li>
+        <li><span class="text-sky2">●</span> كادر تعليمي مؤهل</li>
+        <li><span class="text-navy">◆</span> بيئة آمنة ومحفزة</li>
+      </ul>
+    </div>
+    <!-- ضع صورة المدرسة باسم hero.jpg بجانب الملف لتظهر بدل الرسم -->
+    <div class="relative rounded-2xl overflow-hidden shadow-xl aspect-[4/3] lg:aspect-[4/5] max-h-[34rem] w-full bg-sky-100">
+      <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" class="absolute inset-0 w-full h-full" aria-hidden="true">
+        <rect width="400" height="500" fill="#dbeefe"/><circle cx="320" cy="90" r="38" fill="#F5A623"/>
+        <rect x="50" y="220" width="300" height="200" fill="#fff"/><path d="M130 220L200 150l70 70z" fill="#1E3A8A"/>
+        <rect x="140" y="220" width="120" height="200" fill="#eef2fb"/><circle cx="200" cy="200" r="16" fill="#F5A623"/>
+        <g fill="#38BDF8"><path d="M70 245h25v35H70zM108 245h25v35h-25zM267 245h25v35h-25zM305 245h25v35h-25zM70 310h25v35H70zM108 310h25v35h-25zM267 310h25v35h-25zM305 310h25v35h-25zM160 250h30v35h-30zM210 250h30v35h-30z"/></g>
+        <path d="M175 420v-70a25 25 0 0150 0v70z" fill="#1E3A8A"/>
+        <rect y="420" width="400" height="80" fill="#c7d8ef"/>
+        <g fill="#2f9e6e"><circle cx="45" cy="385" r="34"/><circle cx="355" cy="385" r="34"/></g>
+      </svg>
+      <img src="hero.jpg" alt="مبنى مدرسة نور المعرفة" class="relative w-full h-full object-cover" onerror="this.remove()">
+    </div>
+  </div>
+</section>
+
+<!-- المراحل: ثلاث مراحل متاحة + بطاقة التسجيل لإكمال أربع بطاقات -->
+<section id="stages" class="py-16">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h2 class="text-3xl font-extrabold text-navy">المراحل الدراسية</h2>
+    <p class="mt-2 text-slate-500">رحلة تعليمية متكاملة حتى التخرج</p>
+    <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
+      <article class="card overflow-hidden">
+        <div class="h-24 bg-sky2 grid place-items-center"><span class="w-16 h-16 rounded-full bg-white grid place-items-center text-navy"><svg class="ico" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14"/></svg></span></div>
+        <div class="p-4"><h3 class="font-bold text-navy">المرحلة الابتدائية</h3><p class="mt-2 text-sm">تأسيس متين في القراءة والعلوم واللغات والقيم.</p></div>
+      </article>
+      <article class="card overflow-hidden">
+        <div class="h-24 bg-blue-600 grid place-items-center"><span class="w-16 h-16 rounded-full bg-white grid place-items-center text-navy"><svg class="ico" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3M8 15h8"/></svg></span></div>
+        <div class="p-4"><h3 class="font-bold text-navy">المرحلة المتوسطة</h3><p class="mt-2 text-sm">تنمية التفكير وبناء الشخصية والمهارات الحياتية.</p></div>
+      </article>
+      <article class="card overflow-hidden">
+        <div class="h-24 bg-navy grid place-items-center"><span class="w-16 h-16 rounded-full bg-white grid place-items-center text-navy"><svg class="ico" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg></span></div>
+        <div class="p-4"><h3 class="font-bold text-navy">المرحلة الثانوية</h3><p class="mt-2 text-sm">إعداد أكاديمي قوي للامتحانات والجامعة.</p></div>
+      </article>
+      <a href="#register" class="card overflow-hidden block hover:-translate-y-1 transition">
+        <div class="h-24 bg-gold grid place-items-center"><span class="w-16 h-16 rounded-full bg-white grid place-items-center text-navy"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20h9M16 4l4 4L8 20H4v-4z"/></svg></span></div>
+        <div class="p-4"><h3 class="font-bold text-navy">سجّل ابنك</h3><p class="mt-2 text-sm">اختر المرحلة وأرسل طلبك عبر الواتساب.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- المزايا -->
+<section id="why" class="py-16 bg-mist">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h2 class="text-3xl font-extrabold text-navy">لماذا مدرستنا؟</h2>
+    <p class="mt-2 text-slate-500">مزايا تهم أولياء الأمور والطلاب</p>
+    <div id="features" class="mt-10 grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5"></div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section aria-label="أرقام المدرسة" class="bg-navy text-white py-12">
+  <div id="stats" class="max-w-6xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center"></div>
+</section>
+
+<!-- الأخبار -->
+<section id="news" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-extrabold text-navy">أخبار وأنشطة المدرسة</h2>
+    <p class="mt-2 text-slate-500">فعاليات وإنجازات مجتمعنا المدرسي</p>
+    <div id="newsGrid" class="mt-10 grid md:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<!-- التسجيل -->
+<section id="register" class="py-16 bg-mist">
+  <div class="max-w-3xl mx-auto px-4">
+    <div class="card p-6 sm:p-10">
+      <h2 class="text-3xl font-extrabold text-navy text-center">التسجيل والقبول</h2>
+      <p class="mt-2 text-center text-slate-500">املأ البيانات وسيُفتح الواتساب برسالة جاهزة للإرسال</p>
+      <form id="form" class="mt-8 grid sm:grid-cols-2 gap-4">
+        <label class="font-semibold text-sm">اسم ولي الأمر<input name="parent" required class="mt-1 w-full rounded-lg border border-slate-300 p-3 text-base"></label>
+        <label class="font-semibold text-sm">اسم الطالب<input name="student" required class="mt-1 w-full rounded-lg border border-slate-300 p-3 text-base"></label>
+        <label class="font-semibold text-sm">رقم الهاتف<input name="phone" type="tel" required dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 p-3 text-base text-right"></label>
+        <label class="font-semibold text-sm">المرحلة<select name="stage" class="mt-1 w-full rounded-lg border border-slate-300 p-3 text-base bg-white"><option>الابتدائية</option><option>المتوسطة</option><option>الثانوية</option></select></label>
+        <button class="btn bg-gold text-deep sm:col-span-2">إرسال الطلب عبر الواتساب</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- الفوتر -->
+<footer id="contact" class="bg-deep text-blue-100">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+    <div>
+      <div class="flex items-center gap-3">
+        <img src="logo.png" alt="شعار مدرسة نور المعرفة" class="logo h-14 w-auto">
+        <strong class="text-white text-lg">مدرسة نور المعرفة</strong>
+      </div>
+      <p class="mt-4 leading-loose">نحن نصنع المستقبل.</p>
+    </div>
+    <div>
+      <h3 class="text-white font-bold mb-3">روابط سريعة</h3>
+      <ul class="space-y-2"><li><a href="#stages">المراحل الدراسية</a></li><li><a href="#why">لماذا مدرستنا</a></li><li><a href="#news">الأخبار والأنشطة</a></li><li><a href="#register">التسجيل والقبول</a></li></ul>
+    </div>
+    <div>
+      <h3 class="text-white font-bold mb-3">اتصل بنا</h3>
+      <ul class="space-y-2">
+        <li>الأستاذ/ عبدالعظيم حسن</li>
+        <li><a href="tel:0123081098" dir="ltr">0123081098</a></li>
+        <li><a class="wa underline" data-msg="السلام عليكم" target="_blank" rel="noopener">محادثة واتساب</a></li>
+        <li id="address" class="hidden"></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="text-white font-bold mb-3">موقعنا على الخريطة</h3>
+      <iframe id="map" title="خريطة موقع المدرسة" class="w-full h-40 rounded-xl border-0" loading="lazy"></iframe>
+      <a id="mapLink" class="inline-block mt-2 underline" target="_blank" rel="noopener">عرض على خرائط Google</a>
+    </div>
+  </div>
+  <p class="border-t border-white/10 text-center text-xs py-5">جميع الحقوق محفوظة © <span id="year"></span> مدرسة نور المعرفة</p>
+</footer>
+
+<a class="wa fixed bottom-4 left-4 z-40 w-14 h-14 rounded-full bg-green-500 text-white grid place-items-center shadow-lg" data-msg="السلام عليكم، لدي استفسار عن التسجيل" target="_blank" rel="noopener" aria-label="تواصل عبر الواتساب">
+  <svg class="ico" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1zM9 9c0 3 3 6 6 6"/></svg>
+</a>
+
+<script>
+/* ===== عدّل بيانات المدرسة من هنا ===== */
+const WHATSAPP = '249123081098';   // رقم الواتساب بالصيغة الدولية بدون +
+const ADDRESS  = '';               // مثال: 'المدينة، الحي، الشارع'
+const STATS = [                    // أرقام المدرسة
+  {value:'150', label:'طالب وطالبة'},
+  {value:'25', label:'معلم ومعلمة'},
+  {value:'90%', label:'نسبة النجاح'},
+  {value:'3', label:'مراحل دراسية'}
+];
+const NEWS = [                     // أمثلة: استبدلها بأخبار المدرسة الحقيقية
+  {tag:'خبر تجريبي', title:'تكريم الطلاب المتفوقين', date:'أضف التاريخ', img:'news1.jpg', color:'from-navy to-blue-500'},
+  {tag:'خبر تجريبي', title:'اليوم الرياضي المدرسي', date:'أضف التاريخ', img:'news2.jpg', color:'from-emerald-600 to-sky-400'},
+  {tag:'خبر تجريبي', title:'معرض العلوم ومشاريع الطلاب', date:'أضف التاريخ', img:'news3.jpg', color:'from-amber-500 to-yellow-300'}
+];
+const FEATURES = [
+  ['تعليم تقني','توظيف التقنية والوسائل التفاعلية في الدروس','M3 5h18v11H3zM8 20h8M12 16v4'],
+  ['كادر تعليمي متميز','معلمون ذوو خبرة وكفاءة','M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c1-8 15-8 16 0'],
+  ['بيئة آمنة','رعاية واهتمام بسلامة الطلاب','M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4'],
+  ['مناهج قوية','تركيز على الفهم والتحصيل الأكاديمي','M5 4h14v16H5zM9 8h6M9 12h6M9 16h3'],
+  ['أنشطة إبداعية ورياضية','برامج تنمي المواهب وروح الفريق','M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z'],
+  ['تواصل مستمر','متابعة دائمة مع أولياء الأمور','M4 5h16v11H9l-5 4z']
+];
+
+const $ = id => document.getElementById(id);
+
+$('features').innerHTML = FEATURES.map(([t,d,p]) => `
+  <article class="card p-4 sm:p-6">
+    <span class="mx-auto w-14 h-14 rounded-xl bg-blue-50 text-navy grid place-items-center"><svg class="ico" viewBox="0 0 24 24"><path d="${p}"/></svg></span>
+    <h3 class="mt-4 font-bold text-slate-900">${t}</h3><p class="mt-2 text-sm">${d}</p>
+  </article>`).join('');
+
+$('stats').innerHTML = STATS.map(s => `
+  <div><p class="text-4xl font-extrabold text-gold" dir="ltr">${s.value || '—'}</p><p class="mt-1 font-bold">${s.label}</p></div>`).join('');
+
+$('newsGrid').innerHTML = NEWS.map(n => `
+  <article class="card overflow-hidden">
+    <div class="relative h-44 bg-gradient-to-br ${n.color}"><img src="${n.img}" alt="" class="w-full h-full object-cover" onerror="this.remove()"></div>
+    <div class="p-5"><span class="text-xs font-bold bg-blue-50 text-navy rounded-full px-3 py-1">${n.tag}</span>
+    <h3 class="mt-3 font-bold text-slate-900">${n.title}</h3><p class="mt-2 text-xs text-slate-500">${n.date}</p></div>
+  </article>`).join('');
+
+document.querySelectorAll('.wa').forEach(a => a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(a.dataset.msg)}`);
+
+const place = encodeURIComponent(ADDRESS || 'السودان');
+$('map').src = `https://maps.google.com/maps?q=${place}&z=${ADDRESS ? 15 : 5}&output=embed`;
+$('mapLink').href = `https://www.google.com/maps/search/?api=1&query=${place}`;
+if (ADDRESS) { $('address').textContent = ADDRESS; $('address').classList.remove('hidden'); }
+$('year').textContent = new Date().getFullYear();
+
+// شعار بديل مؤقت إلى أن ترفع logo.png
+const fallback = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path d="M32 3l26 9v19c0 16-12 26-26 30C18 57 6 47 6 31V12z" fill="#1E3A8A" stroke="#F5A623" stroke-width="3"/><path d="M32 23c-5-4-11-4-16-2v22c5-2 11-2 16 2 5-4 11-4 16-2V21c-5-2-11-2-16 2zv22" fill="#fff" stroke="#F5A623" stroke-width="2"/></svg>');
+document.querySelectorAll('.logo').forEach(img => {
+  const use = () => { img.onerror = null; img.src = fallback; };
+  img.onerror = use;
+  if (img.complete && !img.naturalWidth) use();
+});
+
+// قائمة الهاتف
+const nav = $('nav'), btn = $('menuBtn');
+const setMenu = open => { nav.classList.toggle('hidden', !open); btn.setAttribute('aria-expanded', open); };
+btn.onclick = () => setMenu(nav.classList.contains('hidden'));
+nav.onclick = e => { if (e.target.closest('a')) setMenu(false); };
+
+// تمييز القسم الحالي
+const links = [...document.querySelectorAll('.nav-link')];
+const spy = new IntersectionObserver(entries => entries.forEach(e => {
+  if (!e.isIntersecting) return;
+  links.forEach(l => {
+    const on = l.hash === '#' + e.target.id;
+    l.classList.toggle('!border-gold', on);
+    l.classList.toggle('text-navy', on);
+  });
+}), {rootMargin:'-45% 0px -50% 0px'});
+links.forEach(l => spy.observe(document.querySelector(l.hash)));
+
+$('form').onsubmit = e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const msg = `طلب تسجيل - مدرسة نور المعرفة\nولي الأمر: ${d.get('parent')}\nالطالب: ${d.get('student')}\nالهاتف: ${d.get('phone')}\nالمرحلة: ${d.get('stage')}`;
+  location.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+};
+</script>
+</body>
+</html>
